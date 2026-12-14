@@ -4,9 +4,9 @@
 
 🇫🇷 [Lire cette page en français](README.md)
 
-## ⬇️ [Download Phone Caster for Windows](https://github.com/theermite/phone-caster/releases/download/v0.9.0/PhoneCaster-Setup-0.9.0.exe)
+## ⬇️ [Download Phone Caster for Windows](https://github.com/theermite/phone-caster/releases/download/v0.10.0/PhoneCaster-Setup-0.10.0.exe)
 
-Version 0.9.0 · about 135 MB · Windows 10 or 11 (64-bit)
+Version 0.10.0 · about 135 MB · Windows 10 or 11 (64-bit)
 
 ![Phone Caster ready to show the phone](images/3-pret-en.png)
 
@@ -14,13 +14,15 @@ Version 0.9.0 · about 135 MB · Windows 10 or 11 (64-bit)
 
 1. **Click the download link** above.
 2. Your browser may say this file is not commonly downloaded: choose **Keep**.
-3. **Open** `PhoneCaster-Setup-0.9.0.exe` from your Downloads.
+3. **Open** `PhoneCaster-Setup-0.10.0.exe` from your Downloads.
 4. If a blue "Windows protected your PC" window appears: click **More info**, then **Run anyway**.
-5. Pick the language, click **Next**, then **Install**. No administrator password is needed.
+5. Pick the setup language, click **Next**, then **Install**. No administrator password is needed.
 
 > These two warnings appear because the app has no paid publisher certificate. Only download it from this page.
 
 ## 2. First launch: one click
+
+The app follows the Windows language (French or English). The flag button at the top changes it.
 
 Phone Caster needs two free tools. Click **Install both**: it does the rest.
 
@@ -37,6 +39,10 @@ Menu names vary a little between phone brands.
 Then choose how to connect the phone.
 
 ### 📶 Wireless (Android 11 or newer)
+
+On your first connection, Phone Caster shows these steps on screen. The **Connection guide** button opens them again.
+
+![The first connection guide](images/5-guide-en.png)
 
 1. Put the phone and the PC on **the same Wi-Fi**.
 2. In Developer options, turn on **Wireless debugging**.
