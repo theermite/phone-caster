@@ -4,9 +4,9 @@
 
 🇬🇧 [Read this page in English](README.en.md)
 
-## ⬇️ [Télécharger Phone Caster pour Windows](https://github.com/theermite/phone-caster/releases/download/v0.10.0/PhoneCaster-Setup-0.10.0.exe)
+## ⬇️ [Télécharger Phone Caster pour Windows](https://github.com/theermite/phone-caster/releases/download/v0.10.1/PhoneCaster-Setup-0.10.1.exe)
 
-Version 0.10.0 · environ 135 Mo · Windows 10 ou 11 (64 bits)
+Version 0.10.1 · environ 135 Mo · Windows 10 ou 11 (64 bits)
 
 ![Phone Caster prêt à afficher le téléphone](images/3-pret-fr.png)
 
@@ -14,7 +14,7 @@ Version 0.10.0 · environ 135 Mo · Windows 10 ou 11 (64 bits)
 
 1. **Clique sur le lien de téléchargement** ci-dessus.
 2. Ton navigateur peut dire que ce fichier est rarement téléchargé : choisis **Conserver**.
-3. **Ouvre le fichier** `PhoneCaster-Setup-0.10.0.exe`, dans tes Téléchargements.
+3. **Ouvre le fichier** `PhoneCaster-Setup-0.10.1.exe`, dans tes Téléchargements.
 4. Si une fenêtre bleue « Windows a protégé votre ordinateur » apparaît : clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 5. Choisis la langue d'installation, clique sur **Suivant**, puis sur **Installer**. Aucun mot de passe administrateur n'est demandé.
 
